@@ -1,5 +1,6 @@
-Original script by @maxgrass
-No longer working with the latest version of Google Chrome
+Original script by @maxgrass.
+
+No longer working with the latest version of Google Chrome.
 
 1. Open Google Chrome, navigate to `chrome://settings/`
 2. Open the Console by pressing F12
