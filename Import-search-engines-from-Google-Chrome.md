@@ -2,6 +2,8 @@ Original script by @maxgrass.
 
 No longer working with the latest version of Google Chrome.
 
+***
+
 1. Open Google Chrome, navigate to `chrome://settings/`
 2. Open the Console by pressing F12
 3. Paste the following script and press Enter. A json file containing the search engines will be downloaded.
