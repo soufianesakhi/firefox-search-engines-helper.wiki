@@ -1,3 +1,5 @@
+Original script by @maxgrass
+
 1. Open Google Chrome, navigate to `chrome://settings/`
 2. Open the Console by pressing F12
 3. Paste the following script and press Enter. A json file containing the search engines will be downloaded.
@@ -34,6 +36,7 @@
           iconURL:
             e.iconURL ||
             "https://www.google.com/s2/favicons?domain=" + getHostname(e.url),
+          keyword: e.keyword,
         };
       });
 
